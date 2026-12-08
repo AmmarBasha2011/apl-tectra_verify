@@ -1,0 +1,20 @@
+{
+  "name": "tectra_verify",
+  "package": "tectra-verify",
+  "version": "1.0.0",
+  "title": "مكتبة tectra_verify — مكتبة tectra_verify للغة APL للغة APL",
+  "description": "مكتبة tectra_verify للغة APL. كلمات عربية للغة APL تلف حزمة tectra_verify.",
+  "entry": "tectra_verify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tectra-verify"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tectra_verify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tectra_verify"
+}
